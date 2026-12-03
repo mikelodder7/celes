@@ -15,7 +15,7 @@ use std::{
 fn complete_data_supports_global_and_country_lookups() {
     let subdivisions = Subdivision::subdivisions();
 
-    assert_eq!(SUBDIVISION_DATA_VERSION, "48.2");
+    assert_eq!(SUBDIVISION_DATA_VERSION, "49");
     assert_eq!(subdivisions.len(), 5_027);
     assert_eq!(subdivisions.first().map(|value| value.code), Some("AD-02"));
     assert_eq!(subdivisions.last().map(|value| value.code), Some("ZW-MW"));
@@ -37,7 +37,7 @@ fn complete_data_supports_global_and_country_lookups() {
 
     let united_states = Country::the_united_states_of_america().subdivisions();
     assert!(united_states.iter().any(|value| value.code == "US-CA"));
-    assert!(Country::antarctica().subdivisions().is_empty());
+    assert_eq!(Country::antarctica().subdivisions(), []);
 }
 
 #[test]
@@ -48,6 +48,13 @@ fn subdivisions_resolve_their_country() -> Result<(), Box<dyn Error>> {
         california.country(),
         Country::the_united_states_of_america()
     );
+
+    Ok(())
+}
+
+#[test]
+fn cldr_49_corrects_papua_pegunungan_spelling() -> Result<(), Box<dyn Error>> {
+    assert_eq!(Subdivision::from_code("ID-PE")?.name, "Papua Pegunungan");
 
     Ok(())
 }

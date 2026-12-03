@@ -7,7 +7,7 @@ use std::{
     path::PathBuf,
 };
 
-const CLDR_VERSION: &str = "48.2";
+const CLDR_VERSION: &str = "49";
 
 #[derive(Debug)]
 struct Subdivision {

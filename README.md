@@ -193,7 +193,7 @@ Every resolved subdivision contains a validated country association.
 index; it performs no string parsing and cannot fail.
 
 The bundled table contains 5,027 current subdivision codes from Unicode CLDR
-48.2. Deprecated CLDR codes are excluded, entries are sorted by code, and
+49. Deprecated CLDR codes are excluded, entries are sorted by code, and
 lookups use allocation-free binary search. The data remains compatible with
 `no_std`.
 

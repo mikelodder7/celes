@@ -2,6 +2,14 @@
 
 All notable changes to Celes are documented in this file.
 
+## [3.0.1] - 2026-12-03
+
+### Changed
+
+- Updated the bundled subdivision data to Unicode CLDR 49. The only change is
+  the corrected English name for `ID-PE`: "Papua Pegunungan" (was "Papua
+  Pengunungan").
+
 ## [3.0.0] - 2026-09-09
 
 ### Added
@@ -43,4 +51,5 @@ All notable changes to Celes are documented in this file.
 - The crate remains compatible with `no_std`. Core country functionality does
   not require allocation, and subdivision support is also allocation-free.
 
+[3.0.1]: https://github.com/mikelodder7/celes/compare/v3.0.0...v3.0.1
 [3.0.0]: https://github.com/mikelodder7/celes/compare/2.8.0...v3.0.0

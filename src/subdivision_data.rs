@@ -1,7 +1,7 @@
-// Generated from Unicode CLDR 48.2. Do not edit manually.
+// Generated from Unicode CLDR 49. Do not edit manually.
 // SPDX-License-Identifier: Unicode-3.0
 
-pub(super) const CLDR_VERSION: &str = "48.2";
+pub(super) const CLDR_VERSION: &str = "49";
 
 pub(super) static SUBDIVISIONS: [Subdivision; 5027] = [
     subdivision!("AD-02", "Canillo"),
@@ -1940,7 +1940,7 @@ pub(super) static SUBDIVISIONS: [Subdivision; 5027] = [
     subdivision!("ID-PA", "Papua"),
     subdivision!("ID-PB", "West Papua"),
     subdivision!("ID-PD", "Papua Barat Daya"),
-    subdivision!("ID-PE", "Papua Pengunungan"),
+    subdivision!("ID-PE", "Papua Pegunungan"),
     subdivision!("ID-PP", "Papua Islands"),
     subdivision!("ID-PS", "Papua Selatan"),
     subdivision!("ID-PT", "Papua Tengah"),
